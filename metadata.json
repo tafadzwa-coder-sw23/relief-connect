@@ -1,0 +1,5 @@
+{
+  "name": "ReliefConnect",
+  "description": "A centralized disaster relief coordination platform connecting affected individuals, volunteers, and resource managers. Features AI-driven request prioritization, smart resource allocation, and real-time situational analysis using Google Gemini.",
+  "requestFramePermissions": []
+}
