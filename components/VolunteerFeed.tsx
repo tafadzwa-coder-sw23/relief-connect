@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ReliefRequest, UrgencyLevel, RequestStatus, Volunteer } from '../types';
-import { MapPin, Clock, CheckCircle, Search, User, Users, X, Phone, BadgeCheck, Star } from 'lucide-react';
+import { MapPin, Clock, CheckCircle, Search, User, Users, X, Phone, BadgeCheck } from 'lucide-react';
 
 interface VolunteerFeedProps {
   requests: ReliefRequest[];
@@ -231,7 +231,10 @@ const VolunteerFeed: React.FC<VolunteerFeedProps> = ({ requests, volunteers, onA
 
                 {selectedVolunteer.contact && (
                    <div className="pt-4 border-t border-gray-100">
-                     <button className="w-full flex items-center justify-center gap-2 bg-gray-900 text-white py-2.5 rounded-lg hover:bg-gray-800 transition shadow-sm font-medium text-sm">
+                     <button 
+                       onClick={() => alert(`Contacting ${selectedVolunteer.name} at ${selectedVolunteer.contact}...`)}
+                       className="w-full flex items-center justify-center gap-2 bg-gray-900 text-white py-2.5 rounded-lg hover:bg-gray-800 transition shadow-sm font-medium text-sm"
+                     >
                        <Phone className="w-4 h-4" /> Contact Volunteer
                      </button>
                    </div>
